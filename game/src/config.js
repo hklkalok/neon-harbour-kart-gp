@@ -15,11 +15,11 @@ export const KART = {
   maxSpeed: 430,       // px/s on tarmac
   boostSpeed: 652,
   offRoadSpeed: 205,   // dockside cobbles slow you, but not to a crawl
-  accel: 330,
+  accel: 345,          // slightly punchier launch out of slow corners
   brake: 520,
   reverseSpeed: 130,
   turnRate: 2.9,       // rad/s at full lock, scaled by speed
-  grip: 6.5,           // how fast velocity aligns with heading
+  grip: 6.7,           // how fast velocity aligns with heading; a touch less drift
 };
 
 export const ITEMS = {
