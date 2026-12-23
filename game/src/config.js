@@ -14,7 +14,7 @@ export const KART = {
   radius: 24,          // collision circle
   maxSpeed: 430,       // px/s on tarmac
   boostSpeed: 652,
-  offRoadSpeed: 190,
+  offRoadSpeed: 205,   // dockside cobbles slow you, but not to a crawl
   accel: 330,
   brake: 520,
   reverseSpeed: 130,
